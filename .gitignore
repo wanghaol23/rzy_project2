@@ -1,0 +1,29 @@
+# PyTorch model files
+*.pth
+*.pt
+
+# Datasets
+Dataset/
+ButterflyClassificationDataset/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Log files
+logs/
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+
+# Checkpoint directories
+checkpoints/
+checkpoints_dropout_0.6/
+
+# IDE and OS specific files
+.vscode/
+.idea/
+.DS_Store
+ckpt_*.pth

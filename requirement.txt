@@ -1,0 +1,15 @@
+# PyTorch and Torchvision (ensure compatibility with your CUDA version if applicable)
+torch
+torchvision
+
+# For data loading and processing
+Pillow
+
+# For progress bars
+tqdm
+
+# For metrics and reporting
+scikit-learn
+
+# For plotting the accuracy curve
+matplotlib
