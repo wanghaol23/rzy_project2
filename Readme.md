@@ -4,6 +4,20 @@
 - 环境安装：
     -  命令：`pip install -r requirements.txt`
 
+## 数据集位置
+- 数据集应放置在项目根目录下的 `Dataset` 文件夹中。
+- 训练集目录结构示例：
+  ```
+  Dataset/
+  ├── train/
+  │   ├── class1/
+  │   ├── class2/
+  │   └── ...
+  └── val/
+      ├── class1/
+      ├── class2/
+      └── ...
+  ```
 
 ## 训练说明
 1. 数据准备：使用 `ImageFolder` 和 `DataLoader` 加载和预处理图像数据。
@@ -16,3 +30,6 @@
 1. 加载模型：从保存的权重文件中加载训练好的模型。
 2. 评估指标：使用准确率和混淆矩阵等指标评估模型在验证集上的表现。
 3. 运行说明： 运行eval.py 格式如下：python eval.py --checkpoint checkpoints/ckpt_40.pth
+
+# 代码详见如下github地址：
+https://github.com/wanghaol23/rzy_project2.git
